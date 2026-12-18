@@ -1,0 +1,38 @@
+[33ma9b6d04[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{0}: checkout: moving from 629bee82b2a8f21598897bcf931a4cbe9befbffc to main
+[33m629bee8[m HEAD@{1}: commit: testing detached
+[33m96848cf[m HEAD@{2}: checkout: moving from 1branch to 96848cf
+[33md1abcf9[m[33m ([m[1;32m1branch[m[33m)[m HEAD@{3}: rebase (finish): returning to refs/heads/1branch
+[33md1abcf9[m[33m ([m[1;32m1branch[m[33m)[m HEAD@{4}: commit: resolved the rebase conflict
+[33ma9b6d04[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{5}: rebase (start): checkout main
+[33md3dd173[m[33m ([m[1;31morigin/1branch[m[33m)[m HEAD@{6}: commit: rebase 1branch
+[33m1ba0a83[m HEAD@{7}: checkout: moving from main to 1branch
+[33ma9b6d04[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{8}: commit: rebase main
+[33m01beec5[m HEAD@{9}: commit (merge): keeping the file
+[33m1ca6198[m HEAD@{10}: checkout: moving from 1branch to main
+[33m1ba0a83[m HEAD@{11}: commit: sample file is edited
+[33m96848cf[m HEAD@{12}: checkout: moving from main to 1branch
+[33m1ca6198[m HEAD@{13}: commit: deleted the sample2 file
+[33m18244e2[m HEAD@{14}: checkout: moving from 1branch to main
+[33m96848cf[m HEAD@{15}: checkout: moving from main to 1branch
+[33m18244e2[m HEAD@{16}: commit (merge): cleared the merge conflict
+[33m74939db[m HEAD@{17}: checkout: moving from 1branch to main
+[33m96848cf[m HEAD@{18}: commit: edited from branch1
+[33m2386e10[m HEAD@{19}: checkout: moving from main to 1branch
+[33m74939db[m HEAD@{20}: commit: main branch test edit
+[33me3acde7[m HEAD@{21}: merge 2branch: Merge made by the 'ort' strategy.
+[33m6ee65dd[m HEAD@{22}: checkout: moving from 1branch to main
+[33m2386e10[m HEAD@{23}: checkout: moving from 2branch to 1branch
+[33m6f6df4d[m[33m ([m[1;31morigin/2branch[m[33m, [m[1;32m2branch[m[33m)[m HEAD@{24}: commit: deleted sample2
+[33m2386e10[m HEAD@{25}: checkout: moving from 1branch to 2branch
+[33m2386e10[m HEAD@{26}: checkout: moving from main to 1branch
+[33m6ee65dd[m HEAD@{27}: pull: Fast-forward
+[33m1bccb6c[m HEAD@{28}: checkout: moving from 1branch to main
+[33m2386e10[m HEAD@{29}: checkout: moving from main to 1branch
+[33m1bccb6c[m HEAD@{30}: commit: main commit
+[33m77e72a5[m HEAD@{31}: checkout: moving from 1branch to main
+[33m2386e10[m HEAD@{32}: commit: 3
+[33m77e72a5[m HEAD@{33}: checkout: moving from main to 1branch
+[33m77e72a5[m HEAD@{34}: commit: 2
+[33m510f430[m HEAD@{35}: commit: 1
+[33m39e7ea6[m HEAD@{36}: Branch: renamed refs/heads/master to refs/heads/main
+[33m39e7ea6[m HEAD@{38}: commit (initial): test1
